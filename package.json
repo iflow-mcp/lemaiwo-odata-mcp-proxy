@@ -1,11 +1,11 @@
 {
-  "name": "odata-mcp-proxy",
+  "name": "@iflow-mcp/lemaiwo-odata-mcp-proxy",
   "version": "1.0.0",
   "description": "Config-driven MCP proxy that exposes OData and REST APIs as MCP tools",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "odata-mcp-proxy": "dist/cli.js"
+    "iflow-mcp-lemaiwo-odata-mcp-proxy": "dist/cli.js"
   },
   "files": [
     "dist/"
